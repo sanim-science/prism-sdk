@@ -12,7 +12,7 @@ Prism catches these before they ever reach OpenAI or Anthropic.
 
 ## Install
 
-pip install prism-sdk
+pip install prism-tool
 
 ## Quick Start
 
